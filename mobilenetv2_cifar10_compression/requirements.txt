@@ -1,0 +1,11 @@
+# Versions confirmed in the recorded Colab environment.
+# Install the matching CUDA-enabled PyTorch build for the selected runtime.
+torch==2.14.1+cu130
+torchvision==0.29.1+cu130
+numpy==2.4.6
+
+# Supporting packages used by plotting and experiment tracking.
+# Capture exact installed versions with `python -m pip freeze` for the final run.
+matplotlib
+pandas
+wandb
